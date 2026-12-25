@@ -1,0 +1,21 @@
+{
+  "name": "smart-cane-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "predev": "python scripts/download_model.py",
+    "dev": "vite --host 0.0.0.0",
+    "prebuild": "python scripts/download_model.py",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "node --test",
+    "verify:model": "node scripts/verify-model.mjs"
+  },
+  "dependencies": {
+    "onnxruntime-web": "^1.23.2"
+  },
+  "devDependencies": {
+    "vite": "^7.1.10"
+  }
+}
